@@ -29,9 +29,11 @@
 					? 'btn-error'
 					: 'btn-primary'}"
 				onclick={toggle_recording}
-				aria-label={recording.is_recording
-					? 'Stop recording'
-					: 'Start recording'}
+				aria-label={
+					recording.is_recording
+						? 'Stop recording'
+						: 'Start recording'
+				}
 			>
 				{#if recording.is_recording}
 					<Stop height="24px" width="24px" />
